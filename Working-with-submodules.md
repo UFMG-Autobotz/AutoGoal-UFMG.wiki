@@ -50,13 +50,20 @@ To stash or commit any changes on a submodule, don't forget to be inside of its 
 When you use `git push` inside of the main directory, it doesn't push the submodules by default. In order to do it, you have to add the argument `--recurse-submodules=on-demand` so git pushes the submodules before the main project. Again, an alias was created on the `Script/setup` to make it easier.
 
 ```Shell Script
-# changes stashed and commited inside of the subdirectory
+# changes stashed and committed inside of the subdirectory
 cd .. # go back to the main directory
 git commit -a -m "Changes made on the submodule"
 git spush # alias for git push --recurse-submodules=on-demand
 ```
 You can also push  an specific submodule using `git push` inside of its subdirectory.
 
+# Adding submodules
+
+Besides working with the existing submodules, you may want to improve the repository by adding a new submodule. To do so, simply use:
+
+```Shell Script
+git submodule add <link-to-the-submodule-remote-repository>
+```
 # Read more
 * https://github.com/blog/2104-working-with-submodules
 * https://git-scm.com/book/en/v2/Git-Tools-Submodules
