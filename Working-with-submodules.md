@@ -35,7 +35,7 @@ To avoid the detached HEAD state, you have to tell git what to do when you updat
 ```Shell Script
 git submodule update --remote --merge
 ```
-In this project, this command is included in the `Script/update`, a script that must be run after `git pull`. The script also recompiles every Gazebo plugin on the [Autobotz-Simulator](https://github.com/UFMG-Autobotz/Autobotz-Simulator) submodule (recommended). If you know the plugins you need weren't changed, or want to manually compile the ones you need, you can just run the command above. To make it easer an alias as created on the `Script/setup`:
+In this project, this command is included in the `Script/update`, a script that must be run after `git pull`. The script also recompiles every Gazebo plugin on the [Autobotz-Simulator](https://github.com/UFMG-Autobotz/Autobotz-Simulator) submodule (recommended). If you know the plugins you need weren't changed, or want to manually compile the ones you need, you can just run the command above. To make it easer an alias is created on the `Script/setup`:
 
 ```Shell Script
 git supdate # alias for git submodule update --remote --merge
