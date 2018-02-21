@@ -9,9 +9,9 @@ Visto que não conseguimos fazer com que o robô se locomovesse de forma a chega
 
 Foram implementadas duas estratégias para o goleiro:
 
-*encontra_posicao_goleiro: é a estratégia inicial, descrita na guia de planejamento de movimento, que define a posição desejada do goleiro de acordo com a reta que passa pela bola e pelo artilheiro adversário.
+* encontra_posicao_goleiro: é a estratégia inicial, descrita na guia de planejamento de movimento, que define a posição desejada do goleiro de acordo com a reta que passa pela bola e pelo artilheiro adversário.
 
-*encontra_posicao_goleiro_novo: esta estratégia se apresentou mais eficiente para os penalties no Gazebo. Ela consiste apenas em movimentar o robô paralelamente á linha do gol, de forma que o y do robô seja igual ao y da bola, desde que esse y esteja dentro dos limites da linha do gol.
+* encontra_posicao_goleiro_novo: esta estratégia se apresentou mais eficiente para os penalties no Gazebo. Ela consiste apenas em movimentar o robô paralelamente á linha do gol, de forma que o y do robô seja igual ao y da bola, desde que esse y esteja dentro dos limites da linha do gol.
 
 A estratégia utilizada atualmente nas simulações do Gazebo é a segunda, porém acredita-se que, dependedo da aplicação, a primeira também pode ser útil.
 
